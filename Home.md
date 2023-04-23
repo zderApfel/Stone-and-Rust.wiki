@@ -23,16 +23,3 @@ It is recommended to have [Curse Forge](https://download.curseforge.com/) instal
 
 ***
 
-## Gameplay Tips
-1. DO NOT use an anvil to repair tools anymore, it is now obsolete 
-> * Learn to use **[Tetra](https://tetra.fandom.com/wiki/Tetra_(Minecraft_Mod)_Wiki)** and it will change your world it's really cool
-
-***
-
-## Useful Commands
-1. `/tpa [player name]` Let's you teleport to a player, the other player has to accept the request
-2. `/rtp` Teleports you to a random location (2 minute cooldown) 
-3. `/back` Teleports you back to your death coordinates (2 minute cooldown)
-
-***
-
