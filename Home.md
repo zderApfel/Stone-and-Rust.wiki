@@ -7,7 +7,7 @@ The following is a compiled list of the wikis for each major mod in this modpack
 * [ComputerCraft](https://tweaked.cc/)
 * [Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
 * [Farmer's Delight](https://github.com/vectorwing/FarmersDelight/wiki)
-* [Gun Mod](https://mrcrayfish.com/mods?id=cgm); NOTE: Recipes of this mod have been modified
+* [Gun Mod](https://mrcrayfish.com/mods?id=cgm);  NOTE: Recipes of this mod have been modified
 * [Simple Shops](https://www.curseforge.com/minecraft/mc-mods/simple-shops)
 * [Tetra](https://tetra.fandom.com/wiki/Tetra_(Minecraft_Mod)_Wiki)
 * [Thermal Expansion](http://teamcofh.com/)
