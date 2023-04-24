@@ -4,6 +4,7 @@
 
 The following is a compiled list of the wikis for each major mod in this modpack. We will supply our own wikis for mods that don't have one to the best of our abilities
 
+* [Chisels and Bits](https://wiki.chisels-and-bits.com/)
 * [ComputerCraft](https://tweaked.cc/)
 * [Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
 * [Farmer's Delight](https://github.com/vectorwing/FarmersDelight/wiki)
