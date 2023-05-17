@@ -1,4 +1,4 @@
-# Dust and Stones Wiki
+# Stone and Rust Wiki
 
 ## Mod Wikis
 
